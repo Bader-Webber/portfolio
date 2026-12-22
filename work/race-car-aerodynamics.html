@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Race-Car Body — Bader Bin-Khethaila</title>
+  <meta name="description" content="ME 340 race-car body: SolidWorks CFD, 3D printing and track testing. First body averaged 4.95 s laps vs 5.41 s baseline; second body cut mass 53%.">
+  <meta name="theme-color" content="#f4f2ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231b1a18'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' fill='%23f4f2ee' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css?v=7">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Primary">
+    <a class="mark" href="../index.html" aria-label="Bader Bin-Khethaila, home">B</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#experience">Experience</a>
+    <span class="sep opt" aria-hidden="true"></span>
+    <span class="clock" data-clock aria-hidden="true">PA --:--</span>
+    <span class="sep opt" aria-hidden="true"></span>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="hi" href="../index.html#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+      <span>Say hi</span>
+    </a>
+  </nav>
+
+    <main id="main">
+    <header class="cs-hero">
+      <div class="wrap">
+        <a class="back" href="../index.html#work">← All work</a>
+        <span class="eyebrow">ME 340 · SolidWorks · Spring 2026</span>
+        <h1>Race-car body: aerodynamics and weight</h1>
+        <p class="lede">Our four-person team redesigned the body of a small electric race car to beat the provided baseline car's lap times. I designed and 3D-printed the car shell and its spoiler, ran the drag and lift flow analysis in SolidWorks Flow Simulation, and tested each version on the track.</p>
+
+        <dl class="facts">
+          <div><dt>My role</dt><dd>Body shell and spoiler CAD, 3D printing, CFD flow analysis, track testing</dd></div>
+          <div><dt>Team</dt><dd>Four students, ME 340</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, SolidWorks Flow Simulation, 3D printing, wind tunnel</dd></div>
+          <div><dt>Status</dt><dd><span class="status done">Completed</span></dd></div>
+        </dl>
+
+        <div class="stats">
+          <div class="stat"><div class="num">4.95<small>s</small></div><p>Average lap for my first body, vs. 5.41&nbsp;s for the baseline car on the same lubricant (−8.5%).</p><span class="src">Measured · 10 laps</span></div>
+          <div class="stat"><div class="num">−53<small>%</small></div><p>Body mass from version 1 to version 2: 34&nbsp;g to 16&nbsp;g, keeping the same contours.</p><span class="src">Measured</span></div>
+          <div class="stat"><div class="num">0.04<small>s</small></div><p>Standard deviation across ten laps for the first body, a consistent car.</p><span class="src">Measured · 10 laps</span></div>
+        </div>
+
+        <figure class="cs-cover">
+          <a data-zoom href="../assets/img/racecar-cfd-3d.webp" aria-label="Open the CFD flow image"><img src="../assets/img/racecar-cfd-3d.webp" width="908" height="643" style="object-position: 50% 50%" alt="SolidWorks Flow Simulation of the car body with flow trajectories streaming past it"></a>
+          <figcaption><span class="tag sim">Simulation</span> Flow trajectories around the body in SolidWorks Flow Simulation.</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">01</span><h2>Process</h2></header>
+        <div class="prose">
+          <ol>
+            <li><strong>Baseline:</strong> timed the provided car over ten-lap trials to set the number to beat.</li>
+            <li><strong>Model:</strong> designed the shell in SolidWorks to reduce flow separation and wake: a smooth top, rear shaping and a spoiler.</li>
+            <li><strong>Simulate:</strong> ran drag and lift studies from 2 to 8&nbsp;m/s and traded drag against downforce.</li>
+            <li><strong>Build and test:</strong> 3D-printed each body, tested it in the wind tunnel and on the track, and used the lap times to drive the next version.</li>
+          </ol>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">02</span><h2>Two versions</h2></header>
+        <div class="prose">
+          <div class="figs two">
+            <figure>
+              <a class="frame r-43 contain" data-zoom href="../assets/img/racecar-body1.webp"><img src="../assets/img/racecar-body1.webp" width="578" height="377" loading="lazy" alt="SolidWorks model of body version 1: a curved shell with a placeholder spoiler mount"></a>
+              <figcaption><span class="tag sim">CAD</span><b>Version 1:</b> set the contours and the mounting. One extra print to fix the mount; a thick shell made it heavier than the baseline body.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-43 contain" data-zoom href="../assets/img/racecar-body2.webp"><img src="../assets/img/racecar-body2.webp" width="586" height="396" loading="lazy" alt="SolidWorks model of body version 2: the same curved shell with thinner walls and a raised rear spoiler"></a>
+              <figcaption><span class="tag sim">CAD</span><b>Version 2:</b> same contours, much thinner walls (34&nbsp;g to 16&nbsp;g), and a working spoiler in place of the placeholder.</figcaption>
+            </figure>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <caption>Ten-lap track results</caption>
+              <thead><tr><th scope="col">Car</th><th scope="col">Lubricant</th><th scope="col">Average lap</th><th scope="col">Fastest lap</th></tr></thead>
+              <tbody>
+                <tr><td>Baseline car</td><td>K101</td><td>5.41 s</td><td>5.36 s</td></tr>
+                <tr><td>Body version 1</td><td>K101</td><td>4.95 s</td><td>4.89 s</td></tr>
+                <tr><td>Body version 2</td><td>K103</td><td>5.30 s</td><td>4.9 s</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Version 1 ran on the same lubricant as the baseline, so it gives the fairest comparison. Version 2's laps were run after the class standardized on K103 lubricant, so they shouldn't be compared directly with the K101 runs.</p>
+          <h3>What I took from it</h3>
+          <p>The simulation was a starting point, not the answer: CFD showed which shapes were worth printing, but the lap timer decided what worked. The two versions also made the trade-off concrete. The heavier first body was the fastest, and the much lighter second body stayed competitive, so drag, downforce and weight have to be balanced together rather than optimized one at a time.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Next project">
+      <a href="vertical-farm-capstone.html">
+        <span class="eyebrow">Next project</span>
+        <span class="title">Autonomous vertical farm: charging dock →</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Bader Bin-Khethaila</span>
+      <a href="mailto:baderalkhethaila@gmail.com">baderalkhethaila@gmail.com</a>
+      <a href="../index.html">Home ↑</a>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

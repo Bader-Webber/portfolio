@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vertical Farm Capstone: Autonomous Robot — Bader Bin-Khethaila</title>
+  <meta name="description" content="Penn State capstone, completed Dec 2026: an autonomous robot that moves plants through a two-level vertical farm. I designed its pogo-pin charging dock and led the elevator build.">
+  <meta name="theme-color" content="#f4f2ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231b1a18'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' fill='%23f4f2ee' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css?v=7">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Primary">
+    <a class="mark" href="../index.html" aria-label="Bader Bin-Khethaila, home">B</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#experience">Experience</a>
+    <span class="sep opt" aria-hidden="true"></span>
+    <span class="clock" data-clock aria-hidden="true">PA --:--</span>
+    <span class="sep opt" aria-hidden="true"></span>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="hi" href="../index.html#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+      <span>Say hi</span>
+    </a>
+  </nav>
+
+    <main id="main">
+    <header class="cs-hero">
+      <div class="wrap">
+        <a class="back" href="../index.html#work">← All work</a>
+        <span class="eyebrow">Capstone · Penn State Learning Factory · Fall 2026</span>
+        <h1>Autonomous vertical farm robot: the charging dock and elevator</h1>
+        <p class="lede">Our five-person team built VerdantOS, an autonomous robot that carries plants through a two-level vertical farm so researchers spend less time moving trays by hand. My pieces were the charging dock, the fixed station the robot drives into and charges through spring-loaded pogo pins, and the passive elevator between the two levels. In final testing, the robot navigated, carried plants, docked and charged on its own.</p>
+
+        <dl class="facts">
+          <div><dt>My role</dt><dd>Charging dock: requirements, Fusion 360 CAD, printing, iteration and mounting at the end of the track. Led the elevator build. Divided dock and platform work across the team</dd></div>
+          <div><dt>Team</dt><dd>Five students (3 ME, 1 CompE, 1 CS), $1,400 budget. Sponsor: Dr. Paul Gauthier and Penn State's Indoor Plant Physiology Lab. Instructor: Supraja Sudharsan</dd></div>
+          <div><dt>Timeline</dt><dd>Aug – Dec 2026</dd></div>
+          <div><dt>Status</dt><dd><span class="status done">Completed · Fall 2026 Learning Factory Showcase</span></dd></div>
+        </dl>
+
+        <figure class="cs-cover">
+          <a data-zoom href="../assets/img/capstone-dock-render.webp" aria-label="Open the full-size render"><img src="../assets/img/capstone-dock-render.webp" width="1125" height="885" style="object-position: 50% 50%"
+               alt="Fusion 360 model of Charging_Dock_v1: a rectangular base plate with four slotted mounting holes, an upright wall braced by gussets, and a small separate coupon with four pin holes"></a>
+          <figcaption><span class="status done">Charging dock CAD · rendered in Fusion 360</span></figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <!-- 01 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">01</span><h2>The project</h2></header>
+        <div class="prose">
+          <p>The capstone continued an earlier vertical-farm robot from Spring 2026. Our sponsor, Penn State's Indoor Plant Physiology Lab, wanted plants moved between growing stations without someone carrying them, so researchers could spend that time on research. The team built the full system:</p>
+          <ul class="chips" style="margin: 18px 0 8px">
+            <li>Wooden tracks with guide rails</li><li>Gear-driven drivetrain</li><li>ESP32 on the robot</li><li>RFID tags for location</li><li>Time-of-flight obstacle stop at 15&nbsp;cm</li><li>Raspberry Pi scheduling and dashboard</li><li>Temperature and humidity sensing</li><li>Passive counterweight elevator</li><li>Pogo-pin charging dock</li>
+          </ul>
+          <p>The electronics and software were my computer-engineering and computer-science teammates' work. My parts were mechanical: the charging dock and the elevator.</p>
+          <div class="figs two">
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/farm-existing.webp"><img src="../assets/img/farm-existing.webp" width="1200" height="1600" loading="lazy" alt="A white vertical tower planter beside an aluminium-extrusion rack holding two white growing trays above a blue-lidded reservoir"></a>
+              <figcaption><b>Existing growing hardware in the lab:</b> a vertical tower planter and a two-tray rack over a reservoir.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/farm-lift-robot.webp"><img src="../assets/img/farm-lift-robot.webp" width="1200" height="1600" loading="lazy" alt="Black-painted wooden frame with a rope-and-pulley lift raising a green carriage, next to a long planter bed"></a>
+              <figcaption><b>The earlier robot's lift:</b> a rope-and-pulley hoist carrying a green carriage beside the planter bed.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">02</span><h2>My work: the charging dock</h2></header>
+        <div class="prose">
+          <p>The dock is a fixed station the robot drives into. Contact is made through <strong>spring-loaded pogo pins</strong> rather than a plug. Pogo pins tolerate small misalignment and keep steady contact pressure when the robot doesn't stop in exactly the same spot every time.</p>
+          <p>I modeled version 1 in Fusion 360 as a set of named, parametric sketches, so each feature can be resized on its own as test results come in.</p>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Charging_Dock_v1: features and what they're for</caption>
+              <thead><tr><th scope="col">Feature (sketch)</th><th scope="col">Purpose</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Base plate</strong> with slotted mounting holes</td><td>Bolts the dock down. The slots allow position adjustment when aligning it with the robot.</td></tr>
+                <tr><td><strong>Upright wall</strong> with left and right gussets</td><td>Holds the contact pins on a vertical face. The gussets stiffen the wall against the robot pushing into it.</td></tr>
+                <tr><td><strong>Pogo-pin holes</strong></td><td>Locate the spring contacts.</td></tr>
+                <tr><td><strong>Wire channel</strong> and <strong>cable hole</strong></td><td>Route charging wires through the part instead of loose around it.</td></tr>
+                <tr><td><strong>Polarity mark</strong></td><td>Marks positive and negative so the dock can't be wired backwards.</td></tr>
+                <tr><td><strong>Test coupon</strong> with pin holes</td><td>A small separate block with the same pin holes. It can be printed quickly to check pin fit before printing the full dock.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="figs two">
+            <figure>
+              <a class="frame r-43" data-zoom href="../assets/img/capstone-dock-fusion.webp"><img src="../assets/img/capstone-dock-fusion.webp" width="2000" height="1250" loading="lazy" style="object-position: 0% 30%" alt="Fusion 360 browser panel listing the dock's sketches: base, wall, left and right gussets, pogo hole, wire channel, cable hole, mount slot, coupon, coupon holes and polarity mark"></a>
+              <figcaption><b>Model tree.</b> One named sketch per feature, for easy revision.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-43" data-zoom href="../assets/img/capstone-pogo-pins.webp"><img src="../assets/img/capstone-pogo-pins.webp" width="1200" height="1600" loading="lazy" style="object-position: 50% 62%" alt="A small zip bag of gold-coloured spring-loaded pogo pins held in a hand"></a>
+              <figcaption><b>Contacts sourced:</b> P75-E2 spring test probes, 16.5&nbsp;mm long with a 1.3&nbsp;mm conical head (supplier spec).</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">03</span><h2>Progress</h2></header>
+        <div class="prose">
+          <ol class="steps">
+            <li class="done"><span class="pt"></span><h4>Team requirements <span class="status done">Done</span></h4><p>Plant transport, autonomous navigation, farm monitoring, charging and scalability, agreed with the sponsor.</p></li>
+            <li class="done"><span class="pt"></span><h4>Charging dock CAD, v1 <span class="status done">Done</span></h4><p>Parametric Fusion 360 model with mounting, contact, wiring and polarity features (6 Oct 2026).</p></li>
+            <li class="done"><span class="pt"></span><h4>Contact hardware sourced <span class="status done">Done</span></h4><p>P75-E2 spring-loaded pogo pins in hand.</p></li>
+            <li class="done"><span class="pt"></span><h4>Print and iterate the dock <span class="status done">Done</span></h4><p>3D-printed the dock and iterated it until it was ready for the capstone build. After the first print, I remeasured the pogo-pin hole and resized it for how the printer actually formed it.</p></li>
+            <li class="done"><span class="pt"></span><h4>Dock pad and mounting <span class="status done">Done</span></h4><p>Built the pad the dock rests on and fixed the dock to it at the end of the track, so it sits where the robot connects.</p></li>
+            <li class="done"><span class="pt"></span><h4>Elevator improvements <span class="status done">Done</span></h4><p>Led the build of the passive pulley elevator: added stops at the platform's upper and lower travel limits, matched its rest height to the track level for a smooth robot transfer, and switched the counterweight to commercial sand so the team can tune it easily.</p></li>
+            <li class="done"><span class="pt"></span><h4>Final testing <span class="status done">Done · Dec 2026</span></h4><p>The robot navigated autonomously, carried plants, docked and charged. Presented at the Fall 2026 Learning Factory Showcase on 9 Dec 2026.</p></li>
+          </ol>
+          <h3>The elevator</h3>
+          <p>The robot rides a passive pulley elevator between the farm's two levels: the green platform is balanced by a sand-filled counterweight on the other end of the rope. I added wooden stops at the top and bottom of the platform's travel, so it always stops at the same two heights, and set the lower rest height to match the track so the robot can roll straight on and off.</p>
+          <figure>
+              <a class="frame r-43" data-zoom href="../assets/img/capstone-elevator-overview.webp"><img src="../assets/img/capstone-elevator-overview.webp" width="1200" height="1600" loading="lazy" alt="The black wooden elevator tower with its green platform beside the aluminium farm rack and the robot"></a>
+              <figcaption><b>Elevator beside the farm rack,</b> with the robot on the upper track.</figcaption>
+            </figure>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">04</span><h2>Results</h2></header>
+        <div class="prose">
+          <div class="table-wrap">
+            <table>
+              <caption>Final status against the sponsor's requirements (team showcase poster, Dec 2026)</caption>
+              <thead><tr><th scope="col">Requirement</th><th scope="col">Result</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Plant transport</strong></td><td>Prototype built; drivetrain functional and validated.</td></tr>
+                <tr><td><strong>Charging</strong></td><td>Implemented and validated: successful docking and charge.</td></tr>
+                <tr><td><strong>Farm monitoring</strong></td><td>Dashboard developed and functional.</td></tr>
+                <tr><td><strong>Autonomous navigation</strong></td><td>Autonomous route tested successfully; the elevator is not automated yet.</td></tr>
+                <tr><td><strong>Scalability</strong></td><td>Designed for expansion; not yet validated.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Limits we reported.</strong> The passive elevator only carries the robot down, so it can't return to the upper level on its own. From its components, we <em>estimate</em> about a day of operation per charge and about 2.5 hours to recharge; long-term charge-cycle testing is a recommended next step, along with automating the elevator.</p>
+          <div style="position:relative;aspect-ratio:16/9;max-width:100%;border-radius:14px;overflow:hidden;margin:22px 0 8px">
+            <iframe src="https://www.youtube-nocookie.com/embed/eQOdFYXDSWU" title="Autonomous Vertical Farming: team project video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <p class="proof">Team video above · <a href="https://sites.psu.edu/lfshowcasefa26/2026/12/09/autonomous-vertical-farming/" target="_blank" rel="noopener">Showcase page with the full poster ↗</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">05</span><h2>What I learned</h2></header>
+        <div class="prose">
+          <p><strong>Design for the printer, not just the model.</strong> My first printed dock didn't fit the way the CAD said it would. Instead of forcing it, I remeasured the pogo-pin hole and resized it for how the printer actually formed it, erring slightly loose: a hole that prints too narrow blocks assembly, while a slightly loose pin can still be secured with adhesive.</p>
+          <p><strong>Own a part, but work across the system.</strong> I made the dock's design calls myself, split the dock and platform work among teammates based on their strengths, stepped into other subsystems like the elevator where the team needed help, and kept everyone updated on results and problems as they came up.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Next project">
+      <a href="kaust-passive-cooling.html">
+        <span class="eyebrow">Next project</span>
+        <span class="title">Passive cooling films for greenhouses →</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Bader Bin-Khethaila</span>
+      <a href="mailto:baderalkhethaila@gmail.com">baderalkhethaila@gmail.com</a>
+      <a href="../index.html">Home ↑</a>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

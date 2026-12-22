@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passive Cooling Films for Greenhouses — Bader Bin-Khethaila</title>
+  <meta name="description" content="KAUST research internship: field and spectrometer testing of white vs. green spectral films for passive greenhouse cooling in Saudi Arabia.">
+  <meta name="theme-color" content="#f4f2ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231b1a18'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' fill='%23f4f2ee' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+  <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css?v=7">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" aria-label="Primary">
+    <a class="mark" href="../index.html" aria-label="Bader Bin-Khethaila, home">B</a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#experience">Experience</a>
+    <span class="sep opt" aria-hidden="true"></span>
+    <span class="clock" data-clock aria-hidden="true">PA --:--</span>
+    <span class="sep opt" aria-hidden="true"></span>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="hi" href="../index.html#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+      <span>Say hi</span>
+    </a>
+  </nav>
+
+  <main id="main">
+    <header class="cs-hero">
+      <div class="wrap">
+        <a class="back" href="../index.html#work">← All work</a>
+        <span class="eyebrow">Research · KAUST · Summer 2025</span>
+        <h1>Passive cooling films for greenhouses in Saudi Arabia</h1>
+        <p class="lede">Can a cheap film cool a greenhouse without using any energy? I compared a white spectral film against the commercial green shade film in use at the time. I measured how each one handles sunlight, from ultraviolet through infrared, then buried thermocouples in soil under each film to see what that meant in the field.</p>
+
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Research intern, KAUST Gifted Student Program</dd></div>
+          <div><dt>Mentors</dt><dd>Dr. Saichao Dang (mentor), Prof. Qiaoqiang Gan (supervisor)</dd></div>
+          <div><dt>Timeline</dt><dd>8 weeks, Jun – Aug 2025, Thuwal, Saudi Arabia</dd></div>
+          <div><dt>Status</dt><dd><span class="status done">Completed</span></dd></div>
+        </dl>
+
+        <figure class="cs-cover">
+          <img src="../assets/img/kaust-field.webp" width="1200" height="1600" style="object-position: 50% 72%"
+               alt="Two raised foam-board stands, one covered with green film and one with white film, on bare soil at the KAUST test field at dusk, with the data logger beside them">
+        </figure>
+
+        <div class="stats">
+          <div class="stat"><div class="num">3–4<small>°C</small></div><p>Cooler soil surface (1&nbsp;cm) under the white film than under the commercial green film, across a ~26-hour test.</p><span class="src">Measured · field</span></div>
+          <div class="stat"><div class="num">1–2<small>°C</small></div><p>Smaller difference at 6&nbsp;cm depth. The benefit is largest near the surface.</p><span class="src">Measured · field</span></div>
+          <div class="stat"><div class="num">≤5<small>°C</small></div><p>How much hotter the green-film surface peaked on a hotter second day. The gap widened as heat increased.</p><span class="src">Measured · field</span></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 01 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">01</span><h2>The problem</h2></header>
+        <div class="prose">
+          <p>Greenhouses in hot climates trap heat. That heat can cut crop yield and drives up the water and energy spent on cooling. One passive option is a <strong>spectral control film</strong>: a cover that reflects, transmits or absorbs different wavelengths of sunlight differently.</p>
+          <p>Sunlight is more than visible light. A large share of its energy arrives as <strong>near-infrared (NIR)</strong>, which plants don't use for photosynthesis but which still heats the soil and air under a cover. A film that turns away more NIR should run cooler underneath.</p>
+          <div class="callout"><p><strong>Question:</strong> how much cooler does soil stay under a white spectral film than under the commercial green shade film used today, and do the films' optical spectra explain the difference?</p></div>
+          <p class="muted">Background: Y. Tian, Y. Lei, S. Zeng, Y. He, C. Feng, Q. Li, R. Waller and Q. Gan, “Passive cooling of greenhouses in extreme climates through spectral control film,” <i>Nexus</i> 2(1), 100058 (2025). <a href="https://doi.org/10.1016/j.ynexs.2025.100058" target="_blank" rel="noopener">doi:10.1016/j.ynexs.2025.100058</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">02</span><h2>What I did</h2></header>
+        <div class="prose">
+          <ul>
+            <li><strong>Optical characterization:</strong> measured transmittance and reflectance of three samples from 250 to 2500&nbsp;nm on a UV–Vis–NIR spectrometer.</li>
+            <li><strong>Test design:</strong> planned a side-by-side outdoor comparison with surface and subsurface thermocouples under each film.</li>
+            <li><strong>Build and deployment:</strong> prepared the film stands, set up the 4-channel logger and ran the test at KAUST.</li>
+            <li><strong>Analysis:</strong> processed the logged temperatures and spectra into the trend and spectral plots below.</li>
+            <li><strong>Communication:</strong> presented the findings as a design recommendation to 50+ faculty at the KAUST Research Poster Symposium.</li>
+          </ul>
+          <h3>How the eight weeks went</h3>
+          <ol class="steps">
+            <li class="done"><span class="pt"></span><h4>Build the setup</h4><p>Made the film panels and stands, prepared the soil plots and wired the thermocouples to the logger. My first laser-cut sunshade frame was too thin and poorly cut to hold the film, so on Dr. Dang's advice I rebuilt it in hardened foam.</p></li>
+            <li class="done"><span class="pt"></span><h4>Test and iterate outdoors</h4><p>A four-week outdoor campaign: 15 field trials across five configurations, used to debug the setup and refine the method.</p></li>
+            <li class="done"><span class="pt"></span><h4>Final measurement</h4><p>Once the setup was dependable, the final dataset was logged over about three days. That run produced the results on this page.</p></li>
+            <li class="done"><span class="pt"></span><h4>Analyze and present</h4><p>Combined the field data with the spectrometer results and presented the poster.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">03</span><h2>Step 1: measure the films</h2></header>
+        <div class="prose">
+          <p>I measured three samples: the <strong>commercial green film</strong> (a knitted shade net, the option in use at the time), <strong>one layer of white film</strong> and <strong>two layers of white film</strong>. Each was scanned for transmittance (how much light passes through) and reflectance (how much bounces back) on a PerkinElmer Lambda 950 with an integrating-sphere accessory, covering ultraviolet, visible, near-infrared and short-wave infrared light.</p>
+          <div class="figs three">
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-samples.webp"><img src="../assets/img/kaust-samples.webp" width="1201" height="1600" loading="lazy" alt="Small green and white film samples labelled 2 and 1 in a zip bag"></a>
+              <figcaption><b>Samples.</b> Green net (2) and white film (1), cut for the spectrometer.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-lambda950.webp"><img src="../assets/img/kaust-lambda950.webp" width="1600" height="1200" loading="lazy" alt="PerkinElmer Lambda 950 UV/Vis/NIR spectrometer on a lab bench"></a>
+              <figcaption><b>Instrument.</b> PerkinElmer Lambda 950 UV/Vis/NIR, KAUST Analytical Chemistry Core Lab.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-spectro-software.webp"><img src="../assets/img/kaust-spectro-software.webp" width="1600" height="1200" loading="lazy" style="object-position: 20% 50%" alt="Spectrometer software listing six runs: reflectance and transmittance for 2-layer, 1-layer and green samples"></a>
+              <figcaption><b>Run list, 15 July 2025.</b> Six scans: R and T for the 2-layer, 1-layer and green samples.</figcaption>
+            </figure>
+          </div>
+          <figure>
+            <a class="frame contain" data-zoom href="../assets/img/kaust-spectra.webp" style="max-width: 520px"><img src="../assets/img/kaust-spectra.webp" width="388" height="460" loading="lazy" alt="Two charts: spectral transmittance and spectral reflectance from 250 to 2500 nm for the green film, white film one layer and white film two layers"></a>
+            <figcaption><span class="tag measured">Measured</span><b>Spectral transmittance (top) and reflectance (bottom), 250–2500&nbsp;nm.</b> Both white samples, especially two layers, transmit less near-infrared and reflect more from UV to NIR than the green film.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">04</span><h2>Step 2: test them outdoors</h2></header>
+        <div class="prose">
+          <p>Two raised stands, one with each film, sat side by side on open ground at KAUST, so both soil patches saw the same weather. Under each stand I placed thermocouple probes at <strong>1&nbsp;cm</strong> (surface) and <strong>6&nbsp;cm</strong> (subsurface) depth, all wired to an AZ&nbsp;88598 four-channel thermocouple logger recording <strong>every 30&nbsp;seconds</strong> for roughly three days. Earlier trial runs had already shaken out the setup, so this final run gave a clean ~26-hour day–night cycle plus a multi-day trend.</p>
+
+          <div class="diagram" role="img" aria-label="Diagram: a white-film stand and a green-film stand over soil, each with a surface probe at 1 cm depth and a subsurface probe at 6 cm depth, both wired to a 4-channel logger">
+            <svg viewBox="0 0 760 300" aria-hidden="true">
+              <defs><pattern id="soil" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#b98d6f"/><circle cx="3" cy="4" r="1" fill="#9d7458"/><circle cx="8" cy="8" r=".8" fill="#9d7458"/></pattern></defs>
+              <!-- sun -->
+              <g stroke="#e0a23a" stroke-width="2" stroke-linecap="round"><circle cx="380" cy="34" r="14" fill="#f3c766" stroke="none"/><path d="M380 8v-4M380 64v-4M354 34h-4M410 34h-4M362 16l-3-3M398 16l3-3"/></g>
+              <!-- soil -->
+              <rect x="20" y="170" width="720" height="110" rx="6" fill="url(#soil)"/>
+              <line x1="20" y1="170" x2="740" y2="170" stroke="#7a5a44" stroke-width="2"/>
+              <!-- stands -->
+              <rect x="60" y="96" width="270" height="10" rx="2" fill="#ffffff" stroke="#8f897f" stroke-width="1.5"/>
+              <rect x="70" y="106" width="16" height="64" fill="#e9e6e0" stroke="#8f897f"/><rect x="304" y="106" width="16" height="64" fill="#e9e6e0" stroke="#8f897f"/>
+              <rect x="430" y="96" width="270" height="10" rx="2" fill="#2f8f72" stroke="#1f6a54" stroke-width="1.5"/>
+              <rect x="440" y="106" width="16" height="64" fill="#e9e6e0" stroke="#8f897f"/><rect x="674" y="106" width="16" height="64" fill="#e9e6e0" stroke="#8f897f"/>
+              <text x="195" y="86" text-anchor="middle" font-size="14">White film</text>
+              <text x="565" y="86" text-anchor="middle" font-size="14">Green film</text>
+              <!-- depth guides -->
+              <line x1="20" y1="184" x2="740" y2="184" stroke="#5c4232" stroke-dasharray="5 5" opacity=".7"/>
+              <line x1="20" y1="244" x2="740" y2="244" stroke="#5c4232" stroke-dasharray="5 5" opacity=".7"/>
+              <text x="28" y="200" font-size="12" fill="#3d2b20" style="fill:#3d2b20">1 cm</text>
+              <text x="28" y="262" font-size="12" fill="#3d2b20" style="fill:#3d2b20">6 cm</text>
+              <!-- probes -->
+              <g><circle cx="195" cy="184" r="7" fill="#2b5fd9" stroke="#fff" stroke-width="2"/><circle cx="195" cy="244" r="7" fill="#2b5fd9" stroke="#fff" stroke-width="2"/>
+                 <circle cx="565" cy="184" r="7" fill="#d9472b" stroke="#fff" stroke-width="2"/><circle cx="565" cy="244" r="7" fill="#d9472b" stroke="#fff" stroke-width="2"/></g>
+              <text x="210" y="200" font-size="12" style="fill:#2a1d15">surface probe</text>
+              <text x="210" y="262" font-size="12" style="fill:#2a1d15">subsurface probe</text>
+              <text x="580" y="200" font-size="12" style="fill:#2a1d15">surface probe</text>
+              <text x="580" y="262" font-size="12" style="fill:#2a1d15">subsurface probe</text>
+              <!-- logger -->
+              <rect x="350" y="132" width="60" height="34" rx="5" fill="#3a3a3f"/><rect x="357" y="138" width="46" height="18" rx="2" fill="#e8823f"/>
+              <text x="380" y="126" text-anchor="middle" font-size="11">4-ch logger · 30 s</text>
+              <path d="M370 166 C 300 175, 230 178, 199 184 M376 166 C 300 210, 240 236, 199 244 M390 166 C 460 175, 530 178, 561 184 M384 166 C 460 210, 520 236, 561 244" fill="none" stroke="#6d665d" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <p class="muted" style="font-size:14px">Schematic, not to scale. Redrawn from Figure 2 of the poster.</p>
+
+          <div class="figs two">
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-weaving.webp"><img src="../assets/img/kaust-weaving.webp" width="900" height="1600" loading="lazy" style="object-position: 50% 28%" alt="Strips of white film being woven over a cardboard backing on a lab bench"></a>
+              <figcaption><b>Building the white panel.</b> Strips of white film woven over a cardboard backing.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-white-panel.webp"><img src="../assets/img/kaust-white-panel.webp" width="1200" height="1600" loading="lazy" alt="Finished woven white film panel taped over a rectangular opening in a foam board"></a>
+              <figcaption><b>Finished white panel</b>, taped over the opening in a foam-board stand top.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-stands.webp"><img src="../assets/img/kaust-stands.webp" width="900" height="1600" loading="lazy" style="object-position: 50% 45%" alt="Green-film and white-film foam stands next to two soil-filled trays indoors"></a>
+              <figcaption><b>Both stands and the soil trays</b>, built before moving outdoors.</figcaption>
+            </figure>
+            <figure>
+              <a class="frame r-34" data-zoom href="../assets/img/kaust-logger.webp"><img src="../assets/img/kaust-logger.webp" width="1125" height="1500" loading="lazy" alt="AZ 88598 four-channel thermocouple logger on the soil showing CH1 30.7, CH2 29.6, CH3 30.1 and CH4 30.5 degrees Celsius"></a>
+              <figcaption><span class="tag measured">Measured</span><b>Logger in the field, 4 Aug 2025, 22:34.</b> All four channels read 29.6–30.7&nbsp;°C at night.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">05</span><h2>Results</h2></header>
+        <div class="prose">
+          <p>At night the four probes tracked closely. Once the sun came up they separated. <strong>The white film kept surface soil 3–4&nbsp;°C cooler than the commercial green film</strong> through the peak-heat hours of the ~26-hour test. At 6&nbsp;cm the gap shrank to 1–2&nbsp;°C, because deeper soil is buffered from the surface swing.</p>
+          <figure>
+            <a class="frame contain" data-zoom href="../assets/img/kaust-chart-26h.webp"><img src="../assets/img/kaust-chart-26h.webp" width="560" height="440" loading="lazy" alt="Line chart of soil temperature over about 26 hours for white and green films at surface and deep probes, with start-up, nighttime, morning peak-heat and nighttime phases shaded; the green-film curves peak above the white-film curves"></a>
+            <figcaption><span class="tag measured">Measured</span><b>Soil temperature under each film, ~26 hours (°C vs. time of day).</b> Shaded bands mark start-up, night cooling, the morning peak-heat window and the following night.</figcaption>
+          </figure>
+          <p>The two-day record showed the same pattern, amplified. On the second, hotter day the green-film surface probe peaked <strong>up to 5&nbsp;°C</strong> above the white-film probes. The hotter the conditions, the more the white film helped.</p>
+          <figure>
+            <a class="frame contain" data-zoom href="../assets/img/kaust-chart-2day.webp"><img src="../assets/img/kaust-chart-2day.webp" width="560" height="415" loading="lazy" alt="Line chart of soil temperature over two measurement days; day 1 curves peak close together, and on day 2 the green-film curves rise well above the white-film curves"></a>
+            <figcaption><span class="tag measured">Measured</span><b>Soil temperature over two measurement days (°C).</b> Day 2 was recorded later in the week, under hotter conditions.</figcaption>
+          </figure>
+          <h3>Why it works</h3>
+          <p>The spectra explain the field data. The white films let through less near-infrared and reflect more across UV, visible and NIR than the green film, so less solar energy reaches the soil.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 -->
+    <section class="cs-section">
+      <div class="wrap cs-grid">
+        <header><span class="eyebrow">06</span><h2>Takeaways &amp; limits</h2></header>
+        <div class="prose">
+          <h3>Recommendation</h3>
+          <p>For passive cooling in extreme heat, <strong>white spectral film outperformed the commercial green film</strong>, especially in the near-surface soil where roots and seedlings sit, and especially on the hottest days.</p>
+          <h3>What this test can't tell us yet</h3>
+          <ul>
+            <li>The reported dataset comes from the final ~3-day run: one stand per film and one probe per depth, at a single site. The differences are consistent but not statistically replicated.</li>
+            <li>There was no bare-soil control, so the results compare the two films with each other, not with uncovered ground.</li>
+            <li>It measured soil temperature only. Plant growth, air temperature and the visible light available for photosynthesis were outside this test.</li>
+          </ul>
+          <h3>What I'd test next</h3>
+          <ul>
+            <li>Replicate stands for each film, plus an uncovered control plot.</li>
+            <li>A longer campaign covering more weather conditions.</li>
+            <li>Air temperature and photosynthetically active light under each film, to check the cooling doesn't cost the plants usable light.</li>
+          </ul>
+
+          <details class="more">
+            <summary>View the full research poster</summary>
+            <div class="inner">
+              <figure>
+                <a class="frame contain" data-zoom href="../assets/img/kaust-poster.webp"><img src="../assets/img/kaust-poster.webp" width="2000" height="1414" loading="lazy" alt="Research poster: Passive Cooling for Greenhouses in KSA, by Bader Bin Khethaila, Saichao Dang and Qiaoqiang Gan, with introduction, objectives, methods, results and optical-property sections"></a>
+                <figcaption><b>Passive Cooling for Greenhouses in KSA.</b> Bader Bin Khethaila, Saichao Dang, Qiaoqiang Gan. KAUST Gifted Student Program, KAUST Academy, 2025.</figcaption>
+              </figure>
+            </div>
+          </details>
+          <p class="muted" style="font-size:14px">Thanks to the KAUST Academy team, Prof. Qiaoqiang Gan for supervision, and Dr. Saichao Dang for mentoring.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Next project">
+      <a href="trebuchet-launcher.html">
+        <span class="eyebrow">Next project</span>
+        <span class="title">Counterweight trebuchet →</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Bader Bin-Khethaila</span>
+      <a href="mailto:baderalkhethaila@gmail.com">baderalkhethaila@gmail.com</a>
+      <a href="../index.html">Home ↑</a>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
